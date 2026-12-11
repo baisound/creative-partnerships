@@ -26,3 +26,16 @@ button{touch-action:manipulation}button:disabled{opacity:.6;cursor:wait}
 @media(max-width:1000px){.flow-row{grid-template-columns:1.2fr 1fr;gap:28px}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work:last-child{grid-column:1/-1;max-width:calc(50% - 14px)}}
 @media(max-width:700px){.flow-row{grid-template-columns:1fr;gap:24px}.work-grid{grid-template-columns:1fr}.work:last-child{grid-column:auto;max-width:none}.workflow-strip{grid-template-columns:1fr}.hero-copy .lede{font-size:.95rem;line-height:1.65}.play-label{left:12px;bottom:12px;font-size:.9rem;padding:8px 12px}.flow-row h2{font-size:1.7rem}.player-status{font-size:.8rem;bottom:40px}.film-info{padding:22px}}
 @media(max-width:700px){.process-plate text{visibility:hidden}.plate-legend{display:block;color:var(--muted);font-size:.94rem!important;line-height:1.7;margin-top:10px}.flow-row .plate-legend{font-size:.94rem}.mini-step h3{margin-top:12px}}
+
+.nav .official-nav{border:1px solid var(--line);padding:0 12px;gap:7px;white-space:nowrap}
+.nav .official-nav:hover{border-color:var(--accent);color:var(--accent)}
+.foot{align-items:center;gap:40px;border-top:1px solid var(--line)}
+.official-entry{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 16px;padding:24px;background:var(--panel);text-decoration:none;min-width:0;flex:1;max-width:650px}
+.official-entry img{width:168px;height:auto;grid-column:1;grid-row:1}
+.official-entry-label{font-size:.8rem;grid-column:2;grid-row:1;color:var(--ink)}
+.official-entry-description{grid-column:1/3;grid-row:2;font-size:.9rem;color:var(--muted)}
+.official-entry svg{grid-column:3;grid-row:1/3;color:var(--accent)}
+.official-entry:hover{background:#31252d}.official-entry:hover .official-entry-description{color:var(--ink)}
+.foot nav{max-width:280px;gap:16px 24px;align-content:center}
+@media(max-width:800px){.foot{display:block}.official-entry{max-width:none}.foot nav{max-width:none;margin-top:24px}}
+@media(max-width:420px){.official-entry{padding:20px;gap:10px}.official-entry img{width:140px}.official-entry-label{font-size:.72rem}.nav .official-nav{padding:0 8px}}

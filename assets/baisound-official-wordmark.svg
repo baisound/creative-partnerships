@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="46" viewBox="0 0 252 46" role="img" aria-labelledby="title">
+  <title id="title">バイサウンド</title>
+  <g fill="#FFF4DF">
+    <g id="ba">
+      <path d="M14 11 22 13C19 23 13 34 3 40L1 36C8 28 12 18 14 11ZM27 11C33 18 39 28 43 35L35 39C33 30 29 20 24 14Z"/>
+      <path fill="#FFA997" d="M30 3Q35 4 37 10L34 12Q31 7 28 5ZM37 1Q42 2 44 8L41 10Q38 5 35 3Z"/>
+    </g>
+    <g id="i" transform="translate(45)">
+      <path d="M29 3 37 7Q31 14 24 19V40L17 42V24Q10 28 2 30L0 26Q18 17 29 3Z"/>
+    </g>
+    <g id="sa" transform="translate(85)">
+      <path d="M9 5 16 4V14H28V5L35 3V14H42L40 20H35Q35 37 18 43L15 39Q28 32 28 20H16V29L9 31V20H1L3 14H9Z"/>
+    </g>
+    <g id="u" transform="translate(130)">
+      <path d="M17 3 24 2V10H38L40 12Q39 34 14 43L11 39Q29 30 32 16H9V25L2 27V10H17Z"/>
+    </g>
+    <g id="n" transform="translate(174)">
+      <path d="M4 6Q13 8 20 14L15 20Q9 13 2 10ZM2 33Q24 30 37 10L41 13Q31 35 6 41Z"/>
+    </g>
+    <g id="do" transform="translate(219)">
+      <path d="M4 5 12 3V16Q22 18 32 24L28 30Q20 24 12 21V40L4 42Z"/>
+      <path fill="#FFA997" d="M19 5Q24 6 26 12L23 14Q20 9 17 7ZM26 2Q31 3 33 9L30 11Q27 6 24 4Z"/>
+    </g>
+  </g>
+</svg>
